@@ -27,12 +27,12 @@ print()
 
 # 2.
 
-first_name = str(input("Enter your first name: "))
-surname = str(input("Enter your last name: "))
+first_name = str(input("Enter your first name: ").strip())
+surname = str(input("Enter your last name: ").strip())
 age = int(input("Enter your age: "))
-city = str(input("Enter your city: "))
-favorite_language = str(input("Enter your favorite programming language: "))
-hobby = str(input("Enter your hobby: "))
+city = str(input("Enter your city: ").strip())
+favorite_language = str(input("Enter your favorite programming language: ").strip())
+hobby = str(input("Enter your hobby: ").strip())
 
 
 header = f"{"=" * 10} {"my profile".upper()} {"=" * 10}"
