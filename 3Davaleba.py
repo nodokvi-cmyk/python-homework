@@ -35,7 +35,8 @@ favorite_language = str(input("Enter your favorite programming language: "))
 hobby = str(input("Enter your hobby: "))
 
 
-print(f"{"=" * 10} {"my profile".upper()} {"=" * 10}")
+header = f"{"=" * 10} {"my profile".upper()} {"=" * 10}"
+print(header)
 print()
 
 print(
@@ -47,4 +48,4 @@ print(
     sep="\n")
 
 print()
-print("=" * 32)
+print("=" * len(header))
